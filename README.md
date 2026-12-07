@@ -30,6 +30,8 @@
 
 <p><a href="https://github.com/Santiago-0t/kazari"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-07-light.png"><img alt="kazari: app de escritorio en Rust para personalizar Windows; proyecto personal en curso" src="assets/card-07-dark.png" width="99%"></picture></a></p>
 
+<p><a href="https://github.com/Santiago-0t/akinai"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-08-light.png"><img alt="akinai: ERP pequeño en React y TypeScript con caja, compras, inventario y dashboard; gratis y de código abierto" src="assets/card-08-dark.png" width="99%"></picture></a></p>
+
 <sub>Mi trabajo en la universidad vive en su repositorio interno; aquí lo describo sin publicar su código. Git Flow y Conventional Commits en todo.</sub>
 
 > [!TIP]
